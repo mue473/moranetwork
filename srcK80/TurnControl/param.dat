@@ -1,0 +1,16 @@
+/* ======================================================================= */
+/*   param.dat - parameter def for turntable project based on PIC18FxxK80  */
+/*   (c) 2026 Rainer Müller                                                */
+/* ======================================================================= */
+
+// structure member, default val	description
+
+	EEWORD(fbdevID, 0x5401);	// id for handling position feedback
+	EEWORD(cntlID, 0x30E1);		// id to send the turn commands to
+	EEBYTE(stopPos, 48);		// number of possible turn positions
+	EEBYTE(ccwSens, 1);			// sensor val increases on ccw
+	EEWORD(bridgeID, 0xC0E1);	// id of bridge decoder
+	EEBYTE(motFast, 200);		// speed for moving fast
+	EEBYTE(motSlow, 100);		// speed for moving slow
+	EEBYTE(magFunr, 1);			// function nmbr of unlock relay
+	EEBYTE(hornFunr, 12);		// function nmbr of horn
